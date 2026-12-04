@@ -1,0 +1,11 @@
+.my-list__title {
+  margin: 0 0 16px;
+}
+
+.my-list__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}

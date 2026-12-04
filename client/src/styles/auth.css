@@ -1,0 +1,35 @@
+.auth {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 10px;
+  background-color: var(--color-surface);
+}
+
+.auth__title {
+  margin: 0 0 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.auth__footer {
+  margin: 16px 0 0;
+  color: var(--color-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.auth__link {
+  color: var(--color-accent);
+  transition: color 0.2s;
+}
+
+.auth__link:hover {
+  color: #ff8a8e;
+}
+
+.form__error {
+  margin: 0;
+  color: #ff8a8e;
+  font-size: 14px;
+}

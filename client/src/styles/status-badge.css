@@ -1,0 +1,22 @@
+.status-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-badge_liked {
+  background-color: rgba(62, 207, 142, 0.18);
+  color: #3ecf8e;
+}
+
+.status-badge_pending {
+  background-color: rgba(245, 165, 36, 0.18);
+  color: #f5a524;
+}
+
+.status-badge_disliked {
+  background-color: rgba(255, 107, 107, 0.18);
+  color: #ff6b6b;
+}

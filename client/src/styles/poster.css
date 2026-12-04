@@ -1,0 +1,15 @@
+.poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.poster_empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2a2d38;
+  color: var(--color-muted);
+  font-size: 14px;
+}

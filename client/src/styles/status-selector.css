@@ -1,0 +1,35 @@
+.status-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-selector__option {
+  flex: 1 1 auto;
+  padding: 10px 14px;
+  border: 1px solid #3a3d4a;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-muted);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s;
+}
+
+.status-selector__option:hover {
+  border-color: var(--color-muted);
+  color: var(--color-text);
+}
+
+.status-selector__option_active,
+.status-selector__option_active:hover {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.status-modal {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

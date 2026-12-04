@@ -1,0 +1,79 @@
+:root {
+  --color-bg: #14151a;
+  --color-surface: #1e2028;
+  --color-text: #f2f3f5;
+  --color-muted: #9a9fab;
+  --color-accent: #e5484d;
+  --page-padding: 16px;
+}
+
+body {
+font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  color: inherit;
+}
+
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--page-padding);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #c93a3f;
+}
+
+.button_secondary {
+  background-color: #2a2d38;
+}
+
+.button_secondary:hover {
+  background-color: #3a3d4a;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.page__title {
+  margin: 0 0 24px;
+  text-align: center;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

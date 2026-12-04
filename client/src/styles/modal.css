@@ -1,0 +1,125 @@
+.modal {
+  width: calc(100% - 32px);
+  max-width: 430px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal__content {
+  position: relative;
+  padding: 32px 24px 24px;
+}
+
+.modal__title {
+  margin: 0 0 20px;
+  font-size: 22px;
+}
+
+.modal__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal__close:hover {
+  background-color: #3a3d4a;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form__input {
+  padding: 10px 12px;
+  border: 1px solid #3a3d4a;
+  border-radius: 6px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.form__input::placeholder {
+  color: var(--color-muted);
+}
+
+.form__input:focus {
+  border-color: var(--color-accent);
+}.modal {
+  width: calc(100% - 32px);
+  max-width: 430px;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal__content {
+  position: relative;
+  padding: 32px 24px 24px;
+}
+
+.modal__title {
+  margin: 0 0 20px;
+  font-size: 22px;
+}
+
+.modal__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal__close:hover {
+  background-color: #3a3d4a;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form__input {
+  padding: 10px 12px;
+  border: 1px solid #3a3d4a;
+  border-radius: 6px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.form__input::placeholder {
+  color: var(--color-muted);
+}
+
+.form__input:focus {
+  border-color: var(--color-accent);
+}
